@@ -1,0 +1,10 @@
+streamlit>=1.30.0
+google-api-python-client>=2.100.0
+pytrends>=4.9.2
+atproto>=0.0.46
+tweepy>=4.14.0
+python-dotenv>=1.0.0
+pandas>=2.1.0
+plotly>=5.18.0
+scipy>=1.11.0
+schedule>=1.2.0
