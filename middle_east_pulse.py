@@ -1743,14 +1743,14 @@ with col_pdf:
         )
 
 with col_email:
-    with st.form("email_form"):
-        recipient = st.text_input(
-            "Recipient email",
-            value=SMTP_RECIPIENT,
-            placeholder="recipient@example.com",
-        )
-        send_btn = st.form_submit_button("Email Digest")
-        if send_btn and recipient:
+    recipient = st.text_input(
+        "Recipient email",
+        value="",
+        placeholder="recipient@example.com",
+        key="digest_recipient",
+    )
+    if recipient:
+        if st.button("Email Digest", use_container_width=True):
             all_top = (news_stories or [])[:10]
             with st.spinner("Sending email..."):
                 result = send_digest_email(recipient, all_top, summaries)
